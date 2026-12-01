@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.3
+
+- The mod now runs on game patch 5.02, so anyone still on patch 5.01 should stay on 2.1.2.
+- Fixed the mod undoing patch 5.02 skill fixes, such as those to Flood of Anger, Muscle Memory, Strength Training and the Aerondight sword.
+
 ## 2.1.2
 
 - Every note for other modders in the mod's scripts now starts with Valuable-Run-Lesson, so it stands apart from the game's own comments.
