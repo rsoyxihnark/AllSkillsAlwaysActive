@@ -3,7 +3,7 @@
 ✅Every skill you learn works immediately without equipping.
 ✅It works on a fresh game or mid-playthrough save.
 ✅Every mutation you research runs at once, no more picking one and losing the rest.
-✅Made for the Remaster.
+✅Made for the Remaster, game patch 5.02.
 ✅The debug console is switched on for you: press the key left of 1.
 ❌No skill slot needed.
 ❌No reset & re-learning ability points with Potion of Clearance needed.
